@@ -1,0 +1,283 @@
+{
+  "FJR": [
+    {"division": "FJR-1 (Kamsah)", "age": {"min": null, "max": 3}, "level": null, "weight": null, "gender": null},
+    {"division": "FJR-2 (Kamsah)", "age": {"min": 4, "max": 5}, "level": null, "weight": null, "gender": null},
+    {"division": "FJR-3 (Kamsah)", "age": {"min": 6, "max": 7}, "level": null, "weight": null, "gender": null},
+    {"division": "FJR-4 (Kamsah)", "age": {"min": 8, "max": 9}, "level": null, "weight": null, "gender": null},
+    {"division": "FJR-5 (Kamsah)", "age": {"min": 10, "max": 11}, "level": null, "weight": null, "gender": null},
+    {"division": "FJR-6 (Kamsah)", "age": {"min": 12, "max": null}, "level": null, "weight": null, "gender": null},
+
+    {"division": "FJR-7 (Jayoo)", "age": {"min": null, "max": 5}, "level": null, "weight": null, "gender": null},
+    {"division": "FJR-8 (Jayoo)", "age": {"min": 6, "max": 7}, "level": null, "weight": null, "gender": null},
+    {"division": "FJR-9 (Jayoo)", "age": {"min": 8, "max": 9}, "level": null, "weight": null, "gender": null},
+    {"division": "FJR-10 (Jayoo)", "age": {"min": 10, "max": 11}, "level": null, "weight": null, "gender": null},
+    {"division": "FJR-11 (Jayoo)", "age": {"min": 12, "max": null}, "level": null, "weight": null, "gender": null},
+
+    {"division": "FJR-12 (Hangook)", "age": {"min": null, "max": 7}, "level": null, "weight": null, "gender": null},
+    {"division": "FJR-13 (Hangook)", "age": {"min": 8, "max": 9}, "level": null, "weight": null, "gender": null},
+    {"division": "FJR-14 (Hangook)", "age": {"min": 10, "max": 11}, "level": null, "weight": null, "gender": null},
+    {"division": "FJR-15 (Hangook)", "age": {"min": 12, "max": null}, "level": null, "weight": null, "gender": null},
+
+    {"division": "FJR-16 (Chosang)", "age": {"min": null, "max": 9}, "level": null, "weight": null, "gender": null},
+    {"division": "FJR-17 (Chosang)", "age": {"min": 10, "max": 13}, "level": null, "weight": null, "gender": null},
+    {"division": "FJR-18 (Chosang)", "age": {"min": 14, "max": null}, "level": null, "weight": null, "gender": null},
+    
+    {"division": "FJR-19 (Meegook)", "age": {"min": null, "max": 9}, "level": null, "weight": null, "gender": null},
+    {"division": "FJR-20 (Meegook)", "age": {"min": 10, "max": 13}, "level": null, "weight": null, "gender": null},
+    {"division": "FJR-21 (Meegook)", "age": {"min": 14, "max": null}, "level": null, "weight": null, "gender": null},
+
+    {"division": "FJR-22 (Jungyee)", "age": {"min": null, "max": 9}, "level": null, "weight": null, "gender": null},
+    {"division": "FJR-23 (Jungyee)", "age": {"min": 10, "max": 13}, "level": null, "weight": null, "gender": null},
+    {"division": "FJR-24 (Jungyee)", "age": {"min": 14, "max": null}, "level": null, "weight": null, "gender": null},
+
+    {"division": "FJR-25 (Pyung Wa)", "age": {"min": null, "max": 11}, "level": null, "weight": null, "gender": null},
+    {"division": "FJR-26 (Pyung Wa)", "age": {"min": 12, "max": 17}, "level": null, "weight": null, "gender": null},
+    {"division": "FJR-27 (Pyung Wa)", "age": {"min": 18, "max": 29}, "level": null, "weight": null, "gender": null},
+    {"division": "FJR-28 (Pyung Wa)", "age": {"min": 30, "max": null}, "level": null, "weight": null, "gender": null},
+
+    {"division": "FJR-29 (Exodus)", "age": {"min": null, "max": 11}, "level": null, "weight": null, "gender": null},
+    {"division": "FJR-30 (Exodus)", "age": {"min": 12, "max": 17}, "level": null, "weight": null, "gender": null},
+    {"division": "FJR-31 (Exodus)", "age": {"min": 18, "max": 29}, "level": null, "weight": null, "gender": null},
+    {"division": "FJR-32 (Exodus)", "age": {"min": 30, "max": 39}, "level": null, "weight": null, "gender": null},
+    {"division": "FJR-33 (Exodus)", "age": {"min": 40, "max": null}, "level": null, "weight": null, "gender": null},
+
+    {"division": "FJR-34 (Jashin)", "age": {"min": null, "max": 11}, "level": null, "weight": null, "gender": null},
+    {"division": "FJR-35 (Jashin)", "age": {"min": 12, "max": 17}, "level": null, "weight": null, "gender": null},
+    {"division": "FJR-36 (Jashin)", "age": {"min": 18, "max": 29}, "level": null, "weight": null, "gender": null},
+    {"division": "FJR-37 (Jashin)", "age": {"min": 30, "max": 39}, "level": null, "weight": null, "gender": null},
+    {"division": "FJR-38 (Jashin)", "age": {"min": 40, "max": null}, "level": null, "weight": null, "gender": null},
+
+    {"division": "FJR-39 (Beethoven's V)", "age": {"min": null, "max": 11}, "level": null, "weight": null, "gender": null},
+    {"division": "FJR-40 (Beethoven's V)", "age": {"min": 12, "max": 17}, "level": null, "weight": null, "gender": null},
+    {"division": "FJR-41 (Beethoven's V)", "age": {"min": 18, "max": 29}, "level": null, "weight": null, "gender": null},
+    {"division": "FJR-42 (Beethoven's V)", "age": {"min": 30, "max": 39}, "level": null, "weight": null, "gender": null},
+    {"division": "FJR-43 (Beethoven's V)", "age": {"min": 40, "max": null}, "level": null, "weight": null, "gender": null},
+
+    {"division": "FJR-44 (Granada)", "age": {"min": null, "max": 11}, "level": null, "weight": null, "gender": null},
+    {"division": "FJR-45 (Granada)", "age": {"min": 12, "max": 17}, "level": null, "weight": null, "gender": null},
+    {"division": "FJR-46 (Granada)", "age": {"min": 18, "max": 29}, "level": null, "weight": null, "gender": null},
+    {"division": "FJR-47 (Granada)", "age": {"min": 30, "max": 39}, "level": null, "weight": null, "gender": null},
+    {"division": "FJR-48 (Granada)", "age": {"min": 40, "max": null}, "level": null, "weight": null, "gender": null}
+  ],
+
+  "FC": [
+    {"division": "FC-1", "age": {"min": null, "max": 7}, "level": ["10", "9", "8", "7"], "weight": null, "gender": null},
+    {"division": "FC-2", "age": {"min": 8, "max": 11}, "level": ["10", "9", "8", "7"], "weight": null, "gender": null},
+    {"division": "FC-3", "age": {"min": 12, "max": 17}, "level": ["10", "9", "8", "7"], "weight": null, "gender": null},
+    {"division": "FC-4", "age": {"min": 18, "max": null}, "level": ["10", "9", "8", "7"], "weight": null, "gender": null},
+    {"division": "FC-5", "age": {"min": null, "max": 7}, "level": ["6", "5", "4"], "weight": null, "gender": null},
+    {"division": "FC-6", "age": {"min": 8, "max": 11}, "level": ["6", "5", "4"], "weight": null, "gender": null},
+    {"division": "FC-7", "age": {"min": 12, "max": 17}, "level": ["6", "5", "4"], "weight": null, "gender": null},
+    {"division": "FC-8", "age": {"min": 18, "max": null}, "level": ["6", "5", "4"], "weight": null, "gender": null},
+    {"division": "FC-9", "age": {"min": null, "max": 11}, "level": ["3", "2", "1", "I", "II", "III", "IV", "V", "VI", "VII", "VIII", "IX", "X"], "weight": null, "gender": null},
+    {"division": "FC-10", "age": {"min": 12, "max": 17}, "level": ["3", "2", "1", "I", "II", "III", "IV", "V", "VI", "VII", "VIII", "IX", "X"], "weight": null, "gender": null},
+    {"division": "FC-11", "age": {"min": 18, "max": 29}, "level": ["3", "2", "1", "I", "II", "III", "IV", "V", "VI", "VII", "VIII", "IX", "X"], "weight": null, "gender": null},
+    {"division": "FC-12", "age": {"min": 30, "max": null}, "level": ["3", "2", "1", "I", "II", "III", "IV", "V", "VI", "VII", "VIII", "IX", "X"], "weight": null, "gender": null}
+  ],
+
+  "FT": [
+    {"division": "FT-1", "age": {"min": null, "max": 7}, "level": ["10", "9", "8", "7"], "weight": null, "gender": null},
+    {"division": "FT-2", "age": {"min": 8, "max": 11}, "level": ["10", "9", "8", "7"], "weight": null, "gender": null},
+    {"division": "FT-3", "age": {"min": 12, "max": 17}, "level": ["10", "9", "8", "7"], "weight": null, "gender": null},
+    {"division": "FT-4", "age": {"min": 18, "max": null}, "level": ["10", "9", "8", "7"], "weight": null, "gender": null},
+    {"division": "FT-5", "age": {"min": null, "max": 7}, "level": ["6", "5", "4"], "weight": null, "gender": null},
+    {"division": "FT-6", "age": {"min": 8, "max": 11}, "level": ["6", "5", "4"], "weight": null, "gender": null},
+    {"division": "FT-7", "age": {"min": 12, "max": 17}, "level": ["6", "5", "4"], "weight": null, "gender": null},
+    {"division": "FT-8", "age": {"min": 18, "max": null}, "level": ["6", "5", "4"], "weight": null, "gender": null},
+    {"division": "FT-9", "age": {"min": null, "max": 11}, "level": ["3", "2", "1", "I", "II", "III", "IV", "V", "VI", "VII", "VIII", "IX", "X"], "weight": null, "gender": null},
+    {"division": "FT-10", "age": {"min": 12, "max": 17}, "level": ["3", "2", "1", "I", "II", "III", "IV", "V", "VI", "VII", "VIII", "IX", "X"], "weight": null, "gender": null},
+    {"division": "FT-11", "age": {"min": 18, "max": 29}, "level": ["3", "2", "1", "I", "II", "III", "IV", "V", "VI", "VII", "VIII", "IX", "X"], "weight": null, "gender": null},
+    {"division": "FT-12", "age": {"min": 30, "max": null}, "level": ["3", "2", "1", "I", "II", "III", "IV", "V", "VI", "VII", "VIII", "IX", "X"], "weight": null, "gender": null}
+  ],
+
+  "FCW": [
+    {"division": "FCW-1", "age": {"min": null, "max": 7}, "level": ["10", "9", "8", "7"], "weight": null, "gender": null},
+    {"division": "FCW-2", "age": {"min": 8, "max": 11}, "level": ["10", "9", "8", "7"], "weight": null, "gender": null},
+    {"division": "FCW-3", "age": {"min": 12, "max": 17}, "level": ["10", "9", "8", "7"], "weight": null, "gender": null},
+    {"division": "FCW-4", "age": {"min": 18, "max": null}, "level": ["10", "9", "8", "7"], "weight": null, "gender": null},
+    {"division": "FCW-5", "age": {"min": null, "max": 7}, "level": ["6", "5", "4"], "weight": null, "gender": null},
+    {"division": "FCW-6", "age": {"min": 8, "max": 11}, "level": ["6", "5", "4"], "weight": null, "gender": null},
+    {"division": "FCW-7", "age": {"min": 12, "max": 17}, "level": ["6", "5", "4"], "weight": null, "gender": null},
+    {"division": "FCW-8", "age": {"min": 18, "max": null}, "level": ["6", "5", "4"], "weight": null, "gender": null},
+    {"division": "FCW-9", "age": {"min": null, "max": 11}, "level": ["3", "2", "1", "I", "II", "III", "IV", "V", "VI", "VII", "VIII", "IX", "X"], "weight": null, "gender": null},
+    {"division": "FCW-10", "age": {"min": 12, "max": 17}, "level": ["3", "2", "1", "I", "II", "III", "IV", "V", "VI", "VII", "VIII", "IX", "X"], "weight": null, "gender": null},
+    {"division": "FCW-11", "age": {"min": 18, "max": 29}, "level": ["3", "2", "1", "I", "II", "III", "IV", "V", "VI", "VII", "VIII", "IX", "X"], "weight": null, "gender": null},
+    {"division": "FCW-12", "age": {"min": 30, "max": null}, "level": ["3", "2", "1", "I", "II", "III", "IV", "V", "VI", "VII", "VIII", "IX", "X"], "weight": null, "gender": null}
+  ],
+
+  "FTW": [
+    {"division": "FTW-1", "age": {"min": null, "max": 7}, "level": ["10", "9", "8", "7"], "weight": null, "gender": null},
+    {"division": "FTW-2", "age": {"min": 8, "max": 11}, "level": ["10", "9", "8", "7"], "weight": null, "gender": null},
+    {"division": "FTW-3", "age": {"min": 12, "max": 17}, "level": ["10", "9", "8", "7"], "weight": null, "gender": null},
+    {"division": "FTW-4", "age": {"min": 18, "max": null}, "level": ["10", "9", "8", "7"], "weight": null, "gender": null},
+    {"division": "FTW-5", "age": {"min": null, "max": 7}, "level": ["6", "5", "4"], "weight": null, "gender": null},
+    {"division": "FTW-6", "age": {"min": 8, "max": 11}, "level": ["6", "5", "4"], "weight": null, "gender": null},
+    {"division": "FTW-7", "age": {"min": 12, "max": 17}, "level": ["6", "5", "4"], "weight": null, "gender": null},
+    {"division": "FTW-8", "age": {"min": 18, "max": null}, "level": ["6", "5", "4"], "weight": null, "gender": null},
+    {"division": "FTW-9", "age": {"min": null, "max": 11}, "level": ["3", "2", "1", "I", "II", "III", "IV", "V", "VI", "VII", "VIII", "IX", "X"], "weight": null, "gender": null},
+    {"division": "FTW-10", "age": {"min": 12, "max": 17}, "level": ["3", "2", "1", "I", "II", "III", "IV", "V", "VI", "VII", "VIII", "IX", "X"], "weight": null, "gender": null},
+    {"division": "FTW-11", "age": {"min": 18, "max": 29}, "level": ["3", "2", "1", "I", "II", "III", "IV", "V", "VI", "VII", "VIII", "IX", "X"], "weight": null, "gender": null},
+    {"division": "FTW-12", "age": {"min": 30, "max": null}, "level": ["3", "2", "1", "I", "II", "III", "IV", "V", "VI", "VII", "VIII", "IX", "X"], "weight": null, "gender": null}
+  ],
+
+  "FI": [
+    {"division": "FI-1", "age": {"min": null, "max": 11}, "level": null, "weight": null, "gender": null},
+    {"division": "FI-2", "age": {"min": 12, "max": 17}, "level": null, "weight": null, "gender": null},
+    {"division": "FI-3", "age": {"min": 18, "max": 29}, "level": null, "weight": null, "gender": null},
+    {"division": "FI-4", "age": {"min": 30, "max": null}, "level":  null, "gender": null}
+  ],
+
+  "SP": [
+    {"division": "SP-1a", "age": {"min": null, "max": 5}, "level": null, "weight": null, "gender": "М"},
+    {"division": "SP-1b", "age": {"min": null, "max": 5}, "level": null, "weight": null, "gender": "Ж"},
+
+    {"division": "SP-2a", "age": {"min": 6, "max": 7}, "level": ["10", "9", "8", "7"], "weight": null, "gender": "М"},
+    {"division": "SP-2b", "age": {"min": 6, "max": 7}, "level": ["10", "9", "8", "7"], "weight": null, "gender": "Ж"},
+
+    {"division": "SP-3a", "age": {"min": 8, "max": 9}, "level": ["10", "9", "8", "7"], "weight": null, "gender": "М"},
+    {"division": "SP-3b", "age": {"min": 8, "max": 9}, "level": ["10", "9", "8", "7"], "weight": null, "gender": "Ж"},
+
+    {"division": "SP-4a", "age": {"min": 10, "max": 11}, "level": ["10", "9", "8", "7"], "weight": null, "gender": "М"},
+    {"division": "SP-4b", "age": {"min": 10, "max": 11}, "level": ["10", "9", "8", "7"], "weight": null, "gender": "Ж"},
+
+    {"division": "SP-5a", "age": {"min": 12, "max": 13}, "level": ["10", "9", "8", "7"], "weight": null, "gender": "М"},
+    {"division": "SP-5b", "age": {"min": 12, "max": 13}, "level": ["10", "9", "8", "7"], "weight": null, "gender": "Ж"},
+
+    {"division": "SP-6a", "age": {"min": 14, "max": 15}, "level": ["10", "9", "8", "7"], "weight": null, "gender": "М"},
+    {"division": "SP-6b", "age": {"min": 14, "max": 15}, "level": ["10", "9", "8", "7"], "weight": null, "gender": "Ж"},
+
+    {"division": "SP-7a", "age": {"min": 16, "max": 17}, "level": ["10", "9", "8", "7"], "weight": null, "gender": "М"},
+    {"division": "SP-7b", "age": {"min": 16, "max": 17}, "level": ["10", "9", "8", "7"], "weight": null, "gender": "Ж"},
+
+    {"division": "SP-8a", "age": {"min": 18, "max": 29}, "level": ["10", "9", "8", "7"], "weight": null, "gender": "М"},
+    {"division": "SP-8b", "age": {"min": 18, "max": 29}, "level": ["10", "9", "8", "7"], "weight": null, "gender": "Ж"},
+
+    {"division": "SP-9a", "age": {"min": 30, "max": null}, "level": ["10", "9", "8", "7"], "weight": null, "gender": "М"},
+    {"division": "SP-9b", "age": {"min": 30, "max": null}, "level": ["10", "9", "8", "7"], "weight": null, "gender": "Ж"}
+  ],
+
+  "SC": [
+    {"division": "SC-1", "age": {"min": null, "max": 11}, "level": null, "weight": {"min": null, "max": 20}, "gender": "М"},
+    {"division": "SC-2", "age": {"min": null, "max": 11}, "level": null, "weight": {"min": 21, "max": 25}, "gender": "М"},
+    {"division": "SC-3", "age": {"min": null, "max": 11}, "level": null, "weight": {"min": 26, "max": 30}, "gender": "М"},
+    {"division": "SC-4", "age": {"min": null, "max": 11}, "level": null, "weight": {"min": 31, "max": 35}, "gender": "М"},
+    {"division": "SC-5", "age": {"min": null, "max": 11}, "level": null, "weight": {"min": 36, "max": 40}, "gender": "М"},
+    {"division": "SC-6", "age": {"min": null, "max": 11}, "level": null, "weight": {"min": 40, "max": 45}, "gender": "М"},
+    {"division": "SC-7", "age": {"min": null, "max": 11}, "level": null, "weight": {"min": 46, "max": null}, "gender": "М"},
+
+    {"division": "SC-8", "age": {"min": 12, "max": 13}, "level": null, "weight": {"min": null, "max": 30}, "gender": "М"},
+    {"division": "SC-9", "age": {"min": 12, "max": 13}, "level": null, "weight": {"min": 31, "max": 35}, "gender": "М"},
+    {"division": "SC-10", "age": {"min": 12, "max": 13}, "level": null, "weight": {"min": 36, "max": 40}, "gender": "М"},
+    {"division": "SC-11", "age": {"min": 12, "max": 13}, "level": null, "weight": {"min": 41, "max": 45}, "gender": "М"},
+    {"division": "SC-12", "age": {"min": 12, "max": 13}, "level": null, "weight": {"min": 46, "max": 50}, "gender": "М"},
+    {"division": "SC-13", "age": {"min": 12, "max": 13}, "level": null, "weight": {"min": 51, "max": 55}, "gender": "М"},
+    {"division": "SC-14", "age": {"min": 12, "max": 13}, "level": null, "weight": {"min": 56, "max": 60}, "gender": "М"},
+    {"division": "SC-15", "age": {"min": 12, "max": 13}, "level": null, "weight": {"min": 61, "max": 65}, "gender": "М"},
+    {"division": "SC-16", "age": {"min": 12, "max": 13}, "level": null, "weight": {"min": 66, "max": null}, "gender": "М"},
+
+    {"division": "SC-17", "age": {"min": 14, "max": 15}, "level": null, "weight": {"min": null, "max": 35}, "gender": "М"},
+    {"division": "SC-18", "age": {"min": 14, "max": 15}, "level": null, "weight": {"min": 36, "max": 40}, "gender": "М"},
+    {"division": "SC-19", "age": {"min": 14, "max": 15}, "level": null, "weight": {"min": 41, "max": 45}, "gender": "М"},
+    {"division": "SC-20", "age": {"min": 14, "max": 15}, "level": null, "weight": {"min": 46, "max": 50}, "gender": "М"},
+    {"division": "SC-21", "age": {"min": 14, "max": 15}, "level": null, "weight": {"min": 51, "max": 55}, "gender": "М"},
+    {"division": "SC-22", "age": {"min": 14, "max": 15}, "level": null, "weight": {"min": 56, "max": 60}, "gender": "М"},
+    {"division": "SC-23", "age": {"min": 14, "max": 15}, "level": null, "weight": {"min": 61, "max": 65}, "gender": "М"},
+    {"division": "SC-24", "age": {"min": 14, "max": 15}, "level": null, "weight": {"min": 66, "max": 70}, "gender": "М"},
+    {"division": "SC-25", "age": {"min": 14, "max": 15}, "level": null, "weight": {"min": 71, "max": null}, "gender": "М"},
+
+    {"division": "SC-26", "age": {"min": 16, "max": 17}, "level": null, "weight": {"min": null, "max": 40}, "gender": "М"},
+    {"division": "SC-27", "age": {"min": 16, "max": 17}, "level": null, "weight": {"min": 41, "max": 45}, "gender": "М"},
+    {"division": "SC-28", "age": {"min": 16, "max": 17}, "level": null, "weight": {"min": 46, "max": 50}, "gender": "М"},
+    {"division": "SC-29", "age": {"min": 16, "max": 17}, "level": null, "weight": {"min": 51, "max": 55}, "gender": "М"},
+    {"division": "SC-30", "age": {"min": 16, "max": 17}, "level": null, "weight": {"min": 56, "max": 60}, "gender": "М"},
+    {"division": "SC-31", "age": {"min": 16, "max": 17}, "level": null, "weight": {"min": 61, "max": 65}, "gender": "М"},
+    {"division": "SC-32", "age": {"min": 16, "max": 17}, "level": null, "weight": {"min": 66, "max": 70}, "gender": "М"},
+    {"division": "SC-33", "age": {"min": 16, "max": 17}, "level": null, "weight": {"min": 71, "max": 75}, "gender": "М"},
+    {"division": "SC-34", "age": {"min": 16, "max": 17}, "level": null, "weight": {"min": 76, "max": null}, "gender": "М"},
+
+    {"division": "SC-35", "age": {"min": 18, "max": null}, "level": null, "weight": {"min": null, "max": 55}, "gender": "М"},
+    {"division": "SC-36", "age": {"min": 18, "max": null}, "level": null, "weight": {"min": 56, "max": 65}, "gender": "М"},
+    {"division": "SC-37", "age": {"min": 18, "max": null}, "level": null, "weight": {"min": 66, "max": 75}, "gender": "М"},
+    {"division": "SC-38", "age": {"min": 18, "max": null}, "level": null, "weight": {"min": 76, "max": 85}, "gender": "М"},
+    {"division": "SC-39", "age": {"min": 18, "max": null}, "level": null, "weight": {"min": 86, "max": 95}, "gender": "М"},
+    {"division": "SC-40", "age": {"min": 18, "max": null}, "level": null, "weight": {"min": 96, "max": null}, "gender": "М"},
+
+
+    {"division": "SC-41", "age": {"min": null, "max": 11}, "level": null, "weight": {"min": null, "max": 20}, "gender": "Ж"},
+    {"division": "SC-42", "age": {"min": null, "max": 11}, "level": null, "weight": {"min": 21, "max": 25}, "gender": "Ж"},
+    {"division": "SC-43", "age": {"min": null, "max": 11}, "level": null, "weight": {"min": 26, "max": 30}, "gender": "Ж"},
+    {"division": "SC-44", "age": {"min": null, "max": 11}, "level": null, "weight": {"min": 31, "max": 35}, "gender": "Ж"},
+    {"division": "SC-45", "age": {"min": null, "max": 11}, "level": null, "weight": {"min": 36, "max": 40}, "gender": "Ж"},
+    {"division": "SC-46", "age": {"min": null, "max": 11}, "level": null, "weight": {"min": 40, "max": 45}, "gender": "Ж"},
+    {"division": "SC-47", "age": {"min": null, "max": 11}, "level": null, "weight": {"min": 46, "max": null}, "gender": "Ж"},
+
+    {"division": "SC-48", "age": {"min": 12, "max": 13}, "level": null, "weight": {"min": null, "max": 30}, "gender": "Ж"},
+    {"division": "SC-49", "age": {"min": 12, "max": 13}, "level": null, "weight": {"min": 31, "max": 35}, "gender": "Ж"},
+    {"division": "SC-50", "age": {"min": 12, "max": 13}, "level": null, "weight": {"min": 36, "max": 40}, "gender": "Ж"},
+    {"division": "SC-51", "age": {"min": 12, "max": 13}, "level": null, "weight": {"min": 41, "max": 45}, "gender": "Ж"},
+    {"division": "SC-52", "age": {"min": 12, "max": 13}, "level": null, "weight": {"min": 46, "max": 50}, "gender": "Ж"},
+    {"division": "SC-53", "age": {"min": 12, "max": 13}, "level": null, "weight": {"min": 51, "max": 55}, "gender": "Ж"},
+    {"division": "SC-54", "age": {"min": 12, "max": 13}, "level": null, "weight": {"min": 56, "max": 60}, "gender": "Ж"},
+    {"division": "SC-55", "age": {"min": 12, "max": 13}, "level": null, "weight": {"min": 61, "max": 65}, "gender": "Ж"},
+    {"division": "SC-56", "age": {"min": 12, "max": 13}, "level": null, "weight": {"min": 66, "max": null}, "gender": "Ж"},
+
+    {"division": "SC-57", "age": {"min": 14, "max": 15}, "level": null, "weight": {"min": null, "max": 35}, "gender": "Ж"},
+    {"division": "SC-58", "age": {"min": 14, "max": 15}, "level": null, "weight": {"min": 36, "max": 40}, "gender": "Ж"},
+    {"division": "SC-59", "age": {"min": 14, "max": 15}, "level": null, "weight": {"min": 41, "max": 45}, "gender": "Ж"},
+    {"division": "SC-60", "age": {"min": 14, "max": 15}, "level": null, "weight": {"min": 46, "max": 50}, "gender": "Ж"},
+    {"division": "SC-61", "age": {"min": 14, "max": 15}, "level": null, "weight": {"min": 51, "max": 55}, "gender": "Ж"},
+    {"division": "SC-62", "age": {"min": 14, "max": 15}, "level": null, "weight": {"min": 56, "max": 60}, "gender": "Ж"},
+    {"division": "SC-63", "age": {"min": 14, "max": 15}, "level": null, "weight": {"min": 61, "max": 65}, "gender": "Ж"},
+    {"division": "SC-64", "age": {"min": 14, "max": 15}, "level": null, "weight": {"min": 66, "max": 70}, "gender": "Ж"},
+    {"division": "SC-65", "age": {"min": 14, "max": 15}, "level": null, "weight": {"min": 71, "max": null}, "gender": "Ж"},
+
+    {"division": "SC-66", "age": {"min": 16, "max": 17}, "level": null, "weight": {"min": null, "max": 40}, "gender": "Ж"},
+    {"division": "SC-67", "age": {"min": 16, "max": 17}, "level": null, "weight": {"min": 41, "max": 45}, "gender": "Ж"},
+    {"division": "SC-68", "age": {"min": 16, "max": 17}, "level": null, "weight": {"min": 46, "max": 50}, "gender": "Ж"},
+    {"division": "SC-69", "age": {"min": 16, "max": 17}, "level": null, "weight": {"min": 51, "max": 55}, "gender": "Ж"},
+    {"division": "SC-70", "age": {"min": 16, "max": 17}, "level": null, "weight": {"min": 56, "max": 60}, "gender": "Ж"},
+    {"division": "SC-71", "age": {"min": 16, "max": 17}, "level": null, "weight": {"min": 61, "max": 65}, "gender": "Ж"},
+    {"division": "SC-72", "age": {"min": 16, "max": 17}, "level": null, "weight": {"min": 66, "max": 70}, "gender": "Ж"},
+    {"division": "SC-73", "age": {"min": 16, "max": 17}, "level": null, "weight": {"min": 71, "max": 75}, "gender": "Ж"},
+    {"division": "SC-74", "age": {"min": 16, "max": 17}, "level": null, "weight": {"min": 76, "max": null}, "gender": "Ж"},
+
+    {"division": "SC-75", "age": {"min": 18, "max": null}, "level": null, "weight": {"min": null, "max": 50}, "gender": "Ж"},
+    {"division": "SC-76", "age": {"min": 18, "max": null}, "level": null, "weight": {"min": 51, "max": 60}, "gender": "Ж"},
+    {"division": "SC-77", "age": {"min": 18, "max": null}, "level": null, "weight": {"min": 61, "max": 70}, "gender": "Ж"},
+    {"division": "SC-78", "age": {"min": 18, "max": null}, "level": null, "weight": {"min": 71, "max": 80}, "gender": "Ж"},
+    {"division": "SC-79", "age": {"min": 18, "max": null}, "level": null, "weight": {"min": 81, "max": null}, "gender": "Ж"}
+  ],
+
+  "SK": [
+    {"division": "SK-1", "age": {"min": null, "max": 3}, "level": null, "weight": null, "gender": null},
+    {"division": "SK-2", "age": {"min": 4, "max": 5}, "level": null, "weight": null, "gender": null},
+    {"division": "SK-3", "age": {"min": 6, "max": 7}, "level": null, "weight": null, "gender": null},
+    {"division": "SK-4", "age": {"min": 8, "max": 9}, "level": null, "weight": null, "gender": null},
+    {"division": "SK-5", "age": {"min": 10, "max": 11}, "level": null, "weight": null, "gender": null},
+    {"division": "SK-6", "age": {"min": 12, "max": null}, "level": null, "weight": null, "gender": null}
+  ],
+
+  "ST": [
+    {"division": "ST-1a", "age": null, "level": null, "weight": null, "gender": "М"},
+    {"division": "ST-1b", "age": null, "level": null, "weight": null, "gender": "Ж"}
+  ],
+
+  "BP": [
+    {"division": "BP-1", "age": {"min": null, "max": 3}, "level": null, "weight": null, "gender": null},
+    {"division": "BP-2", "age": {"min": 4, "max": 5}, "level": null, "weight": null, "gender": null},
+    {"division": "BP-3", "age": {"min": 6, "max": 7}, "level": null, "weight": null, "gender": null},
+    {"division": "BP-4", "age": {"min": 8, "max": 9}, "level": null, "weight": null, "gender": null},
+    {"division": "BP-5", "age": {"min": 10, "max": 11}, "level": null, "weight": null, "gender": null},
+    {"division": "BP-6", "age": {"min": 12, "max": 13}, "level": null, "weight": null, "gender": null},
+    {"division": "BP-7", "age": {"min": 14, "max": 15}, "level": null, "weight": null, "gender": null},
+    {"division": "BP-8", "age": {"min": 16, "max": 17}, "level": null, "weight": null, "gender": null},
+    {"division": "BP-9", "age": {"min": 18, "max": 29}, "level": null, "weight": null, "gender": null},
+    {"division": "BP-10", "age": {"min": 30, "max": 39}, "level": null, "weight": null, "gender": null},
+    {"division": "BP-11", "age": {"min": 40, "max": 49}, "level": null, "weight": null, "gender": null},
+    {"division": "BP-12", "age": {"min": 50, "max": null}, "level": null, "weight": null, "gender": null}
+  ],
+
+  "SD": [
+    {"division": "SD-", "age": {"min": null, "max": null}, "level": null, "weight": null, "gender": null}
+  ]
+}
