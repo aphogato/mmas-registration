@@ -115,6 +115,7 @@ FIELD_MAP_FC_FCW = {    # FC, FCW
 # Переопределения по коду (приоритет выше групп)
 FIELD_MAP_BY_CODE = {
     "SK": FIELD_MAP_SK,
+    "BP": FIELD_MAP_SK,
     "FC": FIELD_MAP_FC_FCW,
     "FCW": FIELD_MAP_FC_FCW,
 }
