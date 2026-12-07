@@ -98,12 +98,14 @@ def check_structure():
     """Проверяет наличие необходимых файлов и папок"""
     for directory in (
         BASE_DIR / "data",
-        BASE_DIR / "errors"
+        BASE_DIR / "errors",
+        BASE_DIR / "output",
+        BASE_DIR / "output" / "protocols"
     ):
         if not directory.exists():
             directory.mkdir(parents=True)
             print(
-                f"Создана папка: {directory.name}"
+                f"Создана папка: {BASE_DIR / directory}"
             )
 
     required_files = (
