@@ -17,6 +17,7 @@ DIVISIONS_FILE = BASE_DIR / "templates" / "divisions.json"
 
 OUTPUT_FILE = BASE_DIR / "data" / "Таблица участников.xlsx"
 SD_FILE = BASE_DIR / "data" / "SD.xlsx"
+ST_FILE = BASE_DIR / "data" / "ST.xlsx"
 
 DIV_ERRORS_FILE = BASE_DIR / "errors" / "div_errors.txt"
 SD_DIV_ERRORS_FILE = BASE_DIR / "errors" / "sd_errors.txt"
@@ -618,6 +619,39 @@ def save_sd_pairs(pairs):
     workbook.save(SD_FILE)
 
 
+def save_st_participants(participants):
+    """Сохраняет участников дисциплины ST в ST.xlsx"""
+    rows = []
+
+    for participant in participants:
+        if participant["divisions"]["ST"]:
+            rows.append({
+                "ФИО": participant["fio"],
+                "Капитан": "",
+                "Студия": participant["studio"],
+                "Команда": "",
+                "Пояс": participant["belt"],
+                "Возраст": participant["age"]
+            })
+
+    df = pd.DataFrame(
+        rows,
+        columns=[
+            "ФИО",
+            "Капитан",
+            "Студия",
+            "Команда",
+            "Пояс",
+            "Возраст"
+        ]
+    )
+
+    df.to_excel(
+        ST_FILE,
+        index=False
+    )
+
+
 def save_errors(errors):
     """Сохраняет ошибки определения дивизионов"""
     with DIV_ERRORS_FILE.open(
@@ -673,11 +707,15 @@ def main():
     save_result(participants)
 
     print(
-        f"Обработано участников: {len(participants)}\n  Результат записан в {clean_path(OUTPUT_FILE)}"
+        f"Обработано участников: {len(participants)}\n  Результаты записаны в {clean_path(OUTPUT_FILE)}"
     )
 
     sd_pairs, sd_errors = build_sd_pairs(participants)
     save_sd_pairs(sd_pairs)
+    print(f"  {clean_path(SD_FILE)}")
+
+    save_st_participants(participants)
+    print(f"  {clean_path(ST_FILE)}")
 
     if errors:
         save_errors(errors)
